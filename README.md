@@ -1,16 +1,21 @@
-## Hi there 👋
+# Cybrosoft
 
-<!--
-**cybrosoft/cybrosoft** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Cybrosoft is a global technology company that helps businesses run on reliable, resilient and intelligent technology.
 
-Here are some ideas to get you started:
+## What we do
+- **Cloud:** architecture, migration and managed cloud
+- **AI, Data & Analytics:** AI solutions, data platforms and analytics
+- **IT Infrastructure:** design, virtualization, monitoring and support
+- **Backup & Disaster Recovery:** backup, recovery and business continuity
+- **Web & Digital:** web platforms, integrations and digital transformation
+- **Enterprise Applications:** ERP, integrations, automation and custom software
+- **SME Solutions:** business email, domains and essential tools
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Open source
+Tools and scripts we build and share with the community will be listed here.
+
+## Where we are
+Our Middle East operations are headquartered in Saudi Arabia, and Cybrosoft LLC serves the US and global markets.
+
+## Contact
+🌐 [cybrosoft.com](https://cybrosoft.com)
